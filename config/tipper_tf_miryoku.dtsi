@@ -15,11 +15,11 @@
 // Mouse bindings removed - old ZMK fork doesn't have this file
 // #include <dt-bindings/zmk/mouse.h>
 
-// Mouse keys disabled for old ZMK compatibility
-// Define stubs BEFORE including miryoku.h to prevent redefinition errors
-#include "tipper_tf_mousekeys_stub.h"
-
 #include "../miryoku/miryoku.h"
+
+// Mouse keys disabled for old ZMK compatibility
+// Must come after miryoku.h to replace its real mouse keys ("macro redefined" warnings are expected)
+#include "tipper_tf_mousekeys_stub.h"
 
 / {
   keymap {
