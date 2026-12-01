@@ -20,4 +20,5 @@
 #define U_WH_U &none
 
 // Stub for ZMK Studio (not available in old fork)
-#define studio_unlock &none
+// No '&' here: layers already write '&studio_unlock', so this becomes '&none'
+#define studio_unlock none
