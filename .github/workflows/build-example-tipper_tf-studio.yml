@@ -10,5 +10,6 @@ jobs:
     with:
       board: '["tipper_tf"]'
       nav: '["default"]'
+      clipboard: '["mac"]'
       # Note: Tipper TF uses old ZMK fork (2023) for OLED support
       # ZMK Studio and mouse features not available on this fork
