@@ -56,5 +56,6 @@ MIRYOKU_LAYER_LIST
   #include "tipper_tf_behaviors.dtsi"
 #endif
 
-// Custom user combos
+// Custom user combos (old fork has no require-prior-idle-ms for combos)
+#define U_COMBO_PRIOR_IDLE
 #include "../miryoku/custom_combos.dtsi"

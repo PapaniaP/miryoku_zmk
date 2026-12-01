@@ -4,6 +4,11 @@
 
 #include <dt-bindings/zmk/keys.h>
 
+// The Tipper TF's old ZMK fork has no require-prior-idle-ms; its config defines this as empty
+#ifndef U_COMBO_PRIOR_IDLE
+#define U_COMBO_PRIOR_IDLE require-prior-idle-ms = <150>;
+#endif
+
 / {
     behaviors {
         ht_caps: hold_tap_caps {
@@ -31,7 +36,7 @@
         // ESC: G + M (cross-hand, inner home row)
         combo_escape {
             timeout-ms = <100>;
-            require-prior-idle-ms = <150>;
+            U_COMBO_PRIOR_IDLE
             key-positions = <14 15>;
             bindings = <&kp ESC>;
         };
@@ -39,7 +44,7 @@
         // Hyper: Z + / (cross-hand, bottom row corners, one-shot)
         combo_hyperkey {
             timeout-ms = <100>;
-            require-prior-idle-ms = <150>;
+            U_COMBO_PRIOR_IDLE
             key-positions = <20 29>;
             bindings = <&macro_hyperkey>;
         };
@@ -47,7 +52,7 @@
         // F13 Leader: D + H (cross-hand, bottom row)
         combo_leader {
             timeout-ms = <100>;
-            require-prior-idle-ms = <150>;
+            U_COMBO_PRIOR_IDLE
             key-positions = <23 26>;
             bindings = <&kp F13>;
         };
@@ -55,7 +60,7 @@
         // F19 Dictation: C + , (cross-hand, home/bottom row)
         combo_dictation {
             timeout-ms = <100>;
-            require-prior-idle-ms = <150>;
+            U_COMBO_PRIOR_IDLE
             key-positions = <22 27>;
             bindings = <&kp F19>;
         };
